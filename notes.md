@@ -3,3 +3,4 @@
 - Day 3: Created a feature branch and practiced VS Code workflow.
 
 - Day 4: Practiced git log, git diff, git restore, and basic terminal commands.
+- Day 5: Learned about .gitignore, how it keeps important files and keys away from github.

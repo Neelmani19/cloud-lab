@@ -1,0 +1,11 @@
+# Secrets and environment variables
+.env
+*.pem
+*.key
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+
+# Temporary logs
+*.log
